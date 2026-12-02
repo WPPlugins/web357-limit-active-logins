@@ -1,0 +1,882 @@
+/* preflight is off: base only emits the --tw-* variable defaults that transforms (toggle knob) and rings need. */
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+#web357-lal-root .lal-relative {
+  position: relative;
+}
+#web357-lal-root .lal-m-0 {
+  margin: 0px;
+}
+#web357-lal-root .lal-mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+#web357-lal-root .lal-my-3 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+#web357-lal-root .lal-mb-0 {
+  margin-bottom: 0px;
+}
+#web357-lal-root .lal-mb-2 {
+  margin-bottom: 0.5rem;
+}
+#web357-lal-root .lal-mb-4 {
+  margin-bottom: 1rem;
+}
+#web357-lal-root .lal-mb-5 {
+  margin-bottom: 1.25rem;
+}
+#web357-lal-root .lal-mb-auto {
+  margin-bottom: auto;
+}
+#web357-lal-root .lal-ml-1 {
+  margin-left: 0.25rem;
+}
+#web357-lal-root .lal-ml-5 {
+  margin-left: 1.25rem;
+}
+#web357-lal-root .lal-ml-auto {
+  margin-left: auto;
+}
+#web357-lal-root .lal-mt-0\.5 {
+  margin-top: 0.125rem;
+}
+#web357-lal-root .lal-mt-1 {
+  margin-top: 0.25rem;
+}
+#web357-lal-root .lal-mt-4 {
+  margin-top: 1rem;
+}
+#web357-lal-root .lal-mt-\[12vh\] {
+  margin-top: 12vh;
+}
+#web357-lal-root .lal-block {
+  display: block;
+}
+#web357-lal-root .lal-inline-block {
+  display: inline-block;
+}
+#web357-lal-root .lal-flex {
+  display: flex;
+}
+#web357-lal-root .lal-inline-flex {
+  display: inline-flex;
+}
+#web357-lal-root .lal-grid {
+  display: grid;
+}
+#web357-lal-root .lal-hidden {
+  display: none;
+}
+#web357-lal-root .lal-h-12 {
+  height: 3rem;
+}
+#web357-lal-root .lal-h-4 {
+  height: 1rem;
+}
+#web357-lal-root .lal-h-5 {
+  height: 1.25rem;
+}
+#web357-lal-root .lal-h-6 {
+  height: 1.5rem;
+}
+#web357-lal-root .lal-h-7 {
+  height: 1.75rem;
+}
+#web357-lal-root .lal-h-9 {
+  height: 2.25rem;
+}
+#web357-lal-root .lal-max-h-80 {
+  max-height: 20rem;
+}
+#web357-lal-root .lal-min-h-\[61px\] {
+  min-height: 61px;
+}
+#web357-lal-root .lal-w-11 {
+  width: 2.75rem;
+}
+#web357-lal-root .lal-w-28 {
+  width: 7rem;
+}
+#web357-lal-root .lal-w-4 {
+  width: 1rem;
+}
+#web357-lal-root .lal-w-5 {
+  width: 1.25rem;
+}
+#web357-lal-root .lal-w-7 {
+  width: 1.75rem;
+}
+#web357-lal-root .lal-w-72 {
+  width: 18rem;
+}
+#web357-lal-root .lal-w-\[min\(560px\,92vw\)\] {
+  width: min(560px, 92vw);
+}
+#web357-lal-root .lal-w-full {
+  width: 100%;
+}
+#web357-lal-root .lal-min-w-0 {
+  min-width: 0px;
+}
+#web357-lal-root .lal-max-w-7xl {
+  max-width: 80rem;
+}
+#web357-lal-root .lal-max-w-md {
+  max-width: 28rem;
+}
+#web357-lal-root .lal-max-w-xl {
+  max-width: 36rem;
+}
+#web357-lal-root .lal-flex-1 {
+  flex: 1 1 0%;
+}
+#web357-lal-root .lal-shrink-0 {
+  flex-shrink: 0;
+}
+#web357-lal-root .lal-translate-x-0\.5 {
+  --tw-translate-x: 0.125rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+#web357-lal-root .lal-translate-x-5 {
+  --tw-translate-x: 1.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+#web357-lal-root .lal-rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+#web357-lal-root .lal-cursor-not-allowed {
+  cursor: not-allowed;
+}
+#web357-lal-root .lal-cursor-pointer {
+  cursor: pointer;
+}
+#web357-lal-root .lal-list-disc {
+  list-style-type: disc;
+}
+#web357-lal-root .lal-list-none {
+  list-style-type: none;
+}
+#web357-lal-root .lal-grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+#web357-lal-root .lal-flex-col {
+  flex-direction: column;
+}
+#web357-lal-root .lal-flex-wrap {
+  flex-wrap: wrap;
+}
+#web357-lal-root .lal-items-start {
+  align-items: flex-start;
+}
+#web357-lal-root .lal-items-center {
+  align-items: center;
+}
+#web357-lal-root .lal-justify-center {
+  justify-content: center;
+}
+#web357-lal-root .lal-justify-between {
+  justify-content: space-between;
+}
+#web357-lal-root .lal-gap-0\.5 {
+  gap: 0.125rem;
+}
+#web357-lal-root .lal-gap-1 {
+  gap: 0.25rem;
+}
+#web357-lal-root .lal-gap-1\.5 {
+  gap: 0.375rem;
+}
+#web357-lal-root .lal-gap-2 {
+  gap: 0.5rem;
+}
+#web357-lal-root .lal-gap-2\.5 {
+  gap: 0.625rem;
+}
+#web357-lal-root .lal-gap-3 {
+  gap: 0.75rem;
+}
+#web357-lal-root .lal-gap-4 {
+  gap: 1rem;
+}
+#web357-lal-root .lal-gap-x-5 {
+  -moz-column-gap: 1.25rem;
+       column-gap: 1.25rem;
+}
+#web357-lal-root .lal-gap-x-6 {
+  -moz-column-gap: 1.5rem;
+       column-gap: 1.5rem;
+}
+#web357-lal-root .lal-gap-y-1 {
+  row-gap: 0.25rem;
+}
+#web357-lal-root .lal-gap-y-2 {
+  row-gap: 0.5rem;
+}
+#web357-lal-root .lal-overflow-hidden {
+  overflow: hidden;
+}
+#web357-lal-root .lal-overflow-x-auto {
+  overflow-x: auto;
+}
+#web357-lal-root .lal-overflow-y-auto {
+  overflow-y: auto;
+}
+#web357-lal-root .lal-whitespace-nowrap {
+  white-space: nowrap;
+}
+#web357-lal-root .lal-rounded {
+  border-radius: 0.25rem;
+}
+#web357-lal-root .lal-rounded-full {
+  border-radius: 9999px;
+}
+#web357-lal-root .lal-rounded-lg {
+  border-radius: var(--radius);
+}
+#web357-lal-root .lal-rounded-md {
+  border-radius: calc(var(--radius) - 2px);
+}
+#web357-lal-root .lal-rounded-none {
+  border-radius: 0px;
+}
+#web357-lal-root .lal-border {
+  border-width: 1px;
+}
+#web357-lal-root .lal-border-0 {
+  border-width: 0px;
+}
+#web357-lal-root .lal-border-b {
+  border-bottom-width: 1px;
+}
+#web357-lal-root .lal-border-t {
+  border-top-width: 1px;
+}
+#web357-lal-root .lal-border-amber-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(252 211 77 / var(--tw-border-opacity, 1));
+}
+#web357-lal-root .lal-border-destructive\/40 {
+  border-color: hsl(var(--destructive) / 0.4);
+}
+#web357-lal-root .lal-border-green-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(134 239 172 / var(--tw-border-opacity, 1));
+}
+#web357-lal-root .lal-border-input {
+  --tw-border-opacity: 1;
+  border-color: hsl(var(--input) / var(--tw-border-opacity, 1));
+}
+#web357-lal-root .lal-border-nav-foreground\/20 {
+  border-color: hsl(var(--nav-foreground) / 0.2);
+}
+#web357-lal-root .lal-border-red-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(252 165 165 / var(--tw-border-opacity, 1));
+}
+#web357-lal-root .lal-border-sky-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(125 211 252 / var(--tw-border-opacity, 1));
+}
+#web357-lal-root .lal-bg-accent {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--accent) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-amber-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 243 199 / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-amber-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-card {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--card) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-green-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(240 253 244 / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-muted-foreground\/40 {
+  background-color: hsl(var(--muted-foreground) / 0.4);
+}
+#web357-lal-root .lal-bg-muted\/40 {
+  background-color: hsl(var(--muted) / 0.4);
+}
+#web357-lal-root .lal-bg-nav {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--nav-bg) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-nav-foreground\/10 {
+  background-color: hsl(var(--nav-foreground) / 0.1);
+}
+#web357-lal-root .lal-bg-nav-hover {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--nav-hover) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-primary {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--primary) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-red-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 242 242 / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-sky-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(240 249 255 / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-success {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--success) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-bg-transparent {
+  background-color: transparent;
+}
+#web357-lal-root .lal-bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .lal-p-0 {
+  padding: 0px;
+}
+#web357-lal-root .lal-p-1 {
+  padding: 0.25rem;
+}
+#web357-lal-root .lal-p-4 {
+  padding: 1rem;
+}
+#web357-lal-root .lal-px-1\.5 {
+  padding-left: 0.375rem;
+  padding-right: 0.375rem;
+}
+#web357-lal-root .lal-px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+#web357-lal-root .lal-px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+#web357-lal-root .lal-px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+#web357-lal-root .lal-px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}
+#web357-lal-root .lal-px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+#web357-lal-root .lal-px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+#web357-lal-root .lal-py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+#web357-lal-root .lal-py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+#web357-lal-root .lal-py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+#web357-lal-root .lal-py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+#web357-lal-root .lal-py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+#web357-lal-root .lal-py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+#web357-lal-root .lal-py-6 {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+#web357-lal-root .lal-pr-8 {
+  padding-right: 2rem;
+}
+#web357-lal-root .lal-text-left {
+  text-align: left;
+}
+#web357-lal-root .lal-text-center {
+  text-align: center;
+}
+#web357-lal-root .lal-align-middle {
+  vertical-align: middle;
+}
+#web357-lal-root .lal-font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+#web357-lal-root .lal-text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+#web357-lal-root .lal-text-\[10px\] {
+  font-size: 10px;
+}
+#web357-lal-root .lal-text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+#web357-lal-root .lal-text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+#web357-lal-root .lal-text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+#web357-lal-root .lal-font-medium {
+  font-weight: 500;
+}
+#web357-lal-root .lal-font-normal {
+  font-weight: 400;
+}
+#web357-lal-root .lal-font-semibold {
+  font-weight: 600;
+}
+#web357-lal-root .lal-leading-7 {
+  line-height: 1.75rem;
+}
+#web357-lal-root .lal-leading-none {
+  line-height: 1;
+}
+#web357-lal-root .lal-text-accent-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--accent-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-accent-foreground\/80 {
+  color: hsl(var(--accent-foreground) / 0.8);
+}
+#web357-lal-root .lal-text-amber-900 {
+  --tw-text-opacity: 1;
+  color: rgb(120 53 15 / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-card-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--card-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-destructive {
+  --tw-text-opacity: 1;
+  color: hsl(var(--destructive) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-foreground\/70 {
+  color: hsl(var(--foreground) / 0.7);
+}
+#web357-lal-root .lal-text-green-900 {
+  --tw-text-opacity: 1;
+  color: rgb(20 83 45 / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-inherit {
+  color: inherit;
+}
+#web357-lal-root .lal-text-muted-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--muted-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-nav-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--nav-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-nav-foreground\/70 {
+  color: hsl(var(--nav-foreground) / 0.7);
+}
+#web357-lal-root .lal-text-primary {
+  --tw-text-opacity: 1;
+  color: hsl(var(--primary) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-primary-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--primary-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-red-900 {
+  --tw-text-opacity: 1;
+  color: rgb(127 29 29 / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-sky-900 {
+  --tw-text-opacity: 1;
+  color: rgb(12 74 110 / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-success {
+  --tw-text-opacity: 1;
+  color: hsl(var(--success) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-text-success-foreground {
+  --tw-text-opacity: 1;
+  color: hsl(var(--success-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .lal-no-underline {
+  text-decoration-line: none;
+}
+#web357-lal-root .lal-opacity-50 {
+  opacity: 0.5;
+}
+#web357-lal-root .lal-shadow {
+  --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+#web357-lal-root .lal-shadow-card {
+  --tw-shadow: var(--card-shadow);
+  --tw-shadow-colored: var(--card-shadow);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+#web357-lal-root .lal-shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+#web357-lal-root .lal-shadow-card {
+  --tw-shadow-color: hsl(var(--card) / 1);
+  --tw-shadow: var(--tw-shadow-colored);
+}
+#web357-lal-root .lal-ring-2 {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+#web357-lal-root .lal-ring-warning\/70 {
+  --tw-ring-color: hsl(var(--warning) / 0.7);
+}
+#web357-lal-root .lal-transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+#web357-lal-root .lal-transition-shadow {
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+#web357-lal-root .lal-transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+#web357-lal-root .lal-duration-500 {
+  transition-duration: 500ms;
+}
+
+/* Theme tokens: same palette as Cookie Consent Manager's admin. */
+#web357-lal-root {
+  --background: 216 33% 97%;
+  --foreground: 214 32% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 214 32% 18%;
+  --primary: 214 68% 33%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 216 33% 94%;
+  --secondary-foreground: 214 32% 18%;
+  --sub-sidebar: 216 25% 96%;
+  --muted: 216 20% 92%;
+  --muted-foreground: 215 14% 46%;
+  --accent: 207 100% 31%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 75% 41%;
+  --destructive-foreground: 0 0% 100%;
+  /* Darker than Cookie Consent Manager's 134 61% 41% so white button text keeps AA contrast (4.8:1). */
+  --success: 134 61% 32%;
+  --success-foreground: 0 0% 100%;
+  --warning: 45 93% 47%;
+  --warning-foreground: 0 0% 10%;
+  --border: 214 20% 88%;
+  --input: 214 20% 80%;
+  --ring: 214 68% 33%;
+  --radius: 0.5rem;
+  --nav-bg: 213 39% 20%;
+  --nav-foreground: 0 0% 100%;
+  --nav-hover: 214 60% 28%;
+  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 32px);
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Minimal stand-in for preflight. :where() keeps specificity at the bare id, so our utilities still win; it only
+   neutralises wp-admin's own element styles. Checkboxes/radios keep wp-admin's native look. */
+#web357-lal-root :where(*:not([type='checkbox'], [type='radio'])) { box-sizing: border-box; border: 0 solid hsl(var(--border)); }
+#web357-lal-root *::before, #web357-lal-root *::after { box-sizing: border-box; }
+#web357-lal-root :where(h1, h2, h3, h4) { margin: 0; color: inherit; }
+#web357-lal-root :where(p, li, th, td, label, input, select, textarea, button) { font-size: inherit; line-height: inherit; }
+#web357-lal-root :where(input, select, textarea, button) { font-family: inherit; color: inherit; }
+#web357-lal-root table { border-collapse: collapse; }
+#web357-lal-root :where(input, select, textarea, button, a):focus { box-shadow: none; }
+#web357-lal-root :where(input, select, textarea, button, a, summary):focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+#web357-lal-root a[target='_blank']::before { content: none !important; padding-inline-end: 0 !important; }
+#web357-lal-root dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+
+/* Full-bleed inside wp-admin, like Cookie Consent Manager: the nav bar touches the admin menu and the top. */
+#wpcontent { padding-left: 0; }
+#wpbody-content > .wrap { margin: 0; }
+
+/* No admin notices from WordPress or other plugins on this screen (notice, notice-warning, inline, update-nag, ...).
+   They sit next to our root, never inside it, and the app shows its own messages (data-lal-notice). */
+#wpbody-content > :is(.notice, .update-nag, .updated, .error, .inline),
+#wpbody-content > .wrap > :is(.notice, .update-nag, .updated, .error, .inline) { display: none !important; }
+
+/* Pulse on the Save button while there are unsaved changes (same effect as Cookie Consent Manager's Publish). */
+@keyframes lal-glow { from { box-shadow: 0 0 4px hsl(134 61% 32% / 0.3); } to { box-shadow: 0 0 12px hsl(134 61% 32% / 0.5); } }
+#web357-lal-root .lal-animate-glow { animation: lal-glow 2s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { #web357-lal-root .lal-animate-glow { animation: none; } }
+#web357-lal-root .placeholder\:lal-text-muted-foreground::-moz-placeholder {
+  --tw-text-opacity: 1;
+  color: hsl(var(--muted-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .placeholder\:lal-text-muted-foreground::placeholder {
+  --tw-text-opacity: 1;
+  color: hsl(var(--muted-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .empty\:lal-hidden:empty {
+  display: none;
+}
+#web357-lal-root .hover\:lal-bg-destructive\/10:hover {
+  background-color: hsl(var(--destructive) / 0.1);
+}
+#web357-lal-root .hover\:lal-bg-muted:hover {
+  --tw-bg-opacity: 1;
+  background-color: hsl(var(--muted) / var(--tw-bg-opacity, 1));
+}
+#web357-lal-root .hover\:lal-bg-nav-hover\/50:hover {
+  background-color: hsl(var(--nav-hover) / 0.5);
+}
+#web357-lal-root .hover\:lal-bg-primary\/90:hover {
+  background-color: hsl(var(--primary) / 0.9);
+}
+#web357-lal-root .hover\:lal-bg-success\/90:hover {
+  background-color: hsl(var(--success) / 0.9);
+}
+#web357-lal-root .hover\:lal-text-destructive:hover {
+  --tw-text-opacity: 1;
+  color: hsl(var(--destructive) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .hover\:lal-text-foreground:hover {
+  --tw-text-opacity: 1;
+  color: hsl(var(--foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .hover\:lal-text-nav-foreground:hover {
+  --tw-text-opacity: 1;
+  color: hsl(var(--nav-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .hover\:lal-text-primary:hover {
+  --tw-text-opacity: 1;
+  color: hsl(var(--primary) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .hover\:lal-text-primary-foreground:hover {
+  --tw-text-opacity: 1;
+  color: hsl(var(--primary-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .hover\:lal-text-success-foreground:hover {
+  --tw-text-opacity: 1;
+  color: hsl(var(--success-foreground) / var(--tw-text-opacity, 1));
+}
+#web357-lal-root .hover\:lal-underline:hover {
+  text-decoration-line: underline;
+}
+#web357-lal-root .disabled\:lal-pointer-events-none:disabled {
+  pointer-events: none;
+}
+#web357-lal-root .disabled\:lal-opacity-50:disabled {
+  opacity: 0.5;
+}
+@media (min-width: 768px) {
+  #web357-lal-root .md\:lal-inline-flex {
+    display: inline-flex;
+  }
+  #web357-lal-root .md\:lal-grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #web357-lal-root .md\:lal-p-6 {
+    padding: 1.5rem;
+  }
+  #web357-lal-root .md\:lal-px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  #web357-lal-root .lg\:lal-mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #web357-lal-root .lg\:lal-w-64 {
+    width: 16rem;
+  }
+  #web357-lal-root .lg\:lal-max-w-7xl {
+    max-width: 80rem;
+  }
+  #web357-lal-root .lg\:lal-flex-row {
+    flex-direction: row;
+  }
+  #web357-lal-root .lg\:lal-flex-col {
+    flex-direction: column;
+  }
+  #web357-lal-root .lg\:lal-gap-0\.5 {
+    gap: 0.125rem;
+  }
+  #web357-lal-root .lg\:lal-gap-2\.5 {
+    gap: 0.625rem;
+  }
+  #web357-lal-root .lg\:lal-overflow-visible {
+    overflow: visible;
+  }
+  #web357-lal-root .lg\:lal-border-b-0 {
+    border-bottom-width: 0px;
+  }
+  #web357-lal-root .lg\:lal-border-r {
+    border-right-width: 1px;
+  }
+  #web357-lal-root .lg\:lal-bg-sub-sidebar {
+    --tw-bg-opacity: 1;
+    background-color: hsl(var(--sub-sidebar) / var(--tw-bg-opacity, 1));
+  }
+  #web357-lal-root .lg\:lal-p-3 {
+    padding: 0.75rem;
+  }
+  #web357-lal-root .lg\:lal-p-6 {
+    padding: 1.5rem;
+  }
+  #web357-lal-root .lg\:lal-px-3 {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  #web357-lal-root .lg\:lal-py-2 {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+  #web357-lal-root .lg\:lal-text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+@media (min-width: 1536px) {
+  #web357-lal-root .\32xl\:lal-pr-64 {
+    padding-right: 16rem;
+  }
+}

@@ -1,0 +1,72 @@
+/* preflight is off: base only emits the --tw-* variable defaults that transforms (toggle knob) and rings need. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens: same palette as Cookie Consent Manager's admin. */
+#web357-lal-root {
+  --background: 216 33% 97%;
+  --foreground: 214 32% 18%;
+  --card: 0 0% 100%;
+  --card-foreground: 214 32% 18%;
+  --primary: 214 68% 33%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 216 33% 94%;
+  --secondary-foreground: 214 32% 18%;
+  --sub-sidebar: 216 25% 96%;
+  --muted: 216 20% 92%;
+  --muted-foreground: 215 14% 46%;
+  --accent: 207 100% 31%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 75% 41%;
+  --destructive-foreground: 0 0% 100%;
+  /* Darker than Cookie Consent Manager's 134 61% 41% so white button text keeps AA contrast (4.8:1). */
+  --success: 134 61% 32%;
+  --success-foreground: 0 0% 100%;
+  --warning: 45 93% 47%;
+  --warning-foreground: 0 0% 10%;
+  --border: 214 20% 88%;
+  --input: 214 20% 80%;
+  --ring: 214 68% 33%;
+  --radius: 0.5rem;
+  --nav-bg: 213 39% 20%;
+  --nav-foreground: 0 0% 100%;
+  --nav-hover: 214 60% 28%;
+  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 32px);
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Minimal stand-in for preflight. :where() keeps specificity at the bare id, so our utilities still win; it only
+   neutralises wp-admin's own element styles. Checkboxes/radios keep wp-admin's native look. */
+#web357-lal-root :where(*:not([type='checkbox'], [type='radio'])) { box-sizing: border-box; border: 0 solid hsl(var(--border)); }
+#web357-lal-root *::before, #web357-lal-root *::after { box-sizing: border-box; }
+#web357-lal-root :where(h1, h2, h3, h4) { margin: 0; color: inherit; }
+#web357-lal-root :where(p, li, th, td, label, input, select, textarea, button) { font-size: inherit; line-height: inherit; }
+#web357-lal-root :where(input, select, textarea, button) { font-family: inherit; color: inherit; }
+#web357-lal-root table { border-collapse: collapse; }
+#web357-lal-root :where(input, select, textarea, button, a):focus { box-shadow: none; }
+#web357-lal-root :where(input, select, textarea, button, a, summary):focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 2px; }
+#web357-lal-root a[target='_blank']::before { content: none !important; padding-inline-end: 0 !important; }
+#web357-lal-root dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+
+/* Full-bleed inside wp-admin, like Cookie Consent Manager: the nav bar touches the admin menu and the top. */
+#wpcontent { padding-left: 0; }
+#wpbody-content > .wrap { margin: 0; }
+
+/* No admin notices from WordPress or other plugins on this screen (notice, notice-warning, inline, update-nag, ...).
+   They sit next to our root, never inside it, and the app shows its own messages (data-lal-notice). */
+#wpbody-content > :is(.notice, .update-nag, .updated, .error, .inline),
+#wpbody-content > .wrap > :is(.notice, .update-nag, .updated, .error, .inline) { display: none !important; }
+
+/* Pulse on the Save button while there are unsaved changes (same effect as Cookie Consent Manager's Publish). */
+@keyframes lal-glow { from { box-shadow: 0 0 4px hsl(134 61% 32% / 0.3); } to { box-shadow: 0 0 12px hsl(134 61% 32% / 0.5); } }
+#web357-lal-root .lal-animate-glow { animation: lal-glow 2s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { #web357-lal-root .lal-animate-glow { animation: none; } }

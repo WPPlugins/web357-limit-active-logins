@@ -1,0 +1,520 @@
+# Copyright (C) 2026 Web357
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Web357 Limit Active Logins 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/web357-limit-active-logins\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-20T00:02:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: web357-limit-active-logins\n"
+
+#. Plugin Name of the plugin
+#: web357-limit-active-logins.php
+msgid "Web357 Limit Active Logins"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: web357-limit-active-logins.php
+msgid "https://www.web357.com/limit-active-logins-wordpress-plugin"
+msgstr ""
+
+#. Description of the plugin
+#: web357-limit-active-logins.php
+msgid "Limit how many devices can be logged in to the same WordPress account at the same time."
+msgstr ""
+
+#. Author of the plugin
+#: web357-limit-active-logins.php
+msgid "Web357"
+msgstr ""
+
+#. Author URI of the plugin
+#: web357-limit-active-logins.php
+msgid "https://www.web357.com/"
+msgstr ""
+
+#: src/Api/AdminApiAbstract.php:39
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Api/AdminApiAbstract.php:45
+msgid "Invalid request."
+msgstr ""
+
+#: src/Api/AdminApiAbstract.php:58
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: src/Api/AdminApiAbstract.php:78
+msgid "Invalid request body."
+msgstr ""
+
+#: src/Api/SessionsApi.php:51
+msgid "Session not found."
+msgstr ""
+
+#: src/Api/SessionsApi.php:53
+msgid "Session ended."
+msgstr ""
+
+#: src/Api/SessionsApi.php:60
+msgid "User not found."
+msgstr ""
+
+#. translators: 1: number of sessions, 2: username
+#: src/Api/SessionsApi.php:68
+#, php-format
+msgid "%1$d session of %2$s ended."
+msgid_plural "%1$d sessions of %2$s ended."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of sessions
+#: src/Api/SessionsApi.php:78
+#, php-format
+msgid "%d session ended. You are still logged in."
+msgid_plural "%d sessions ended. You are still logged in."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Api/SettingsApi.php:35
+msgid "Settings saved."
+msgstr ""
+
+#: src/Hooks/AdminPageHook.php:23
+#: public/js/lal-admin.js:10266
+msgid "Limit Active Logins"
+msgstr ""
+
+#: src/Hooks/AdminPageHook.php:24
+msgid "Active Logins"
+msgstr ""
+
+#: src/Hooks/AdminPageHook.php:27
+#: public/js/lal-admin.js:9682
+#: public/js/lal-admin.js:10270
+msgid "Dashboard"
+msgstr ""
+
+#: src/Hooks/AdminPageHook.php:28
+msgid "Active Sessions"
+msgstr ""
+
+#: src/Hooks/AdminPageHook.php:29
+#: src/LALEngine.php:65
+#: public/js/lal-admin.js:9683
+#: public/js/lal-admin.js:10276
+msgid "Settings"
+msgstr ""
+
+#: src/Hooks/ProfileOverrideHook.php:37
+msgid "Active logins"
+msgstr ""
+
+#: src/Hooks/ProfileOverrideHook.php:40
+#: src/Hooks/ProfileOverrideHook.php:43
+#: public/js/lal-admin.js:9687
+#: public/js/lal-admin.js:10043
+#: public/js/lal-admin.js:10179
+msgid "Maximum active logins"
+msgstr ""
+
+#: src/Hooks/ProfileOverrideHook.php:44
+msgid "Use site default"
+msgstr ""
+
+#: src/Hooks/ProfileOverrideHook.php:45
+msgid "Unlimited"
+msgstr ""
+
+#: src/Hooks/ProfileOverrideHook.php:48
+msgid "Custom:"
+msgstr ""
+
+#: src/Hooks/ProfileOverrideHook.php:52
+msgid "Custom maximum active logins"
+msgstr ""
+
+#. translators: 1: field name, 2: minimum, 3: maximum
+#: src/Models/SettingsModel.php:73
+#, php-format
+msgid "%1$s must be a whole number between %2$d and %3$d."
+msgstr ""
+
+#. translators: 1: field name, 2: allowed values
+#: src/Models/SettingsModel.php:85
+#, php-format
+msgid "%1$s must be one of: %2$s."
+msgstr ""
+
+#: src/Services/Notices.php:36
+msgid "You were logged out because your account signed in on another device."
+msgstr ""
+
+#: src/Services/Notices.php:38
+msgid "You were logged out after a period of inactivity."
+msgstr ""
+
+#: src/Services/Notices.php:40
+msgid "An administrator ended your session."
+msgstr ""
+
+#. translators: %d: maximum number of active logins
+#: src/Services/Notices.php:53
+#, php-format
+msgid "You have reached the maximum number of active logins for this account (%d device). Please log out from another device and try again."
+msgid_plural "You have reached the maximum number of active logins for this account (%d devices). Please log out from another device and try again."
+msgstr[0] ""
+msgstr[1] ""
+
+#: public/js/lal-admin.js:9675
+msgid "Unsaved changes"
+msgstr ""
+
+#: public/js/lal-admin.js:9676
+msgid "Saving…"
+msgstr ""
+
+#: public/js/lal-admin.js:9676
+msgid "Save settings"
+msgstr ""
+
+#: public/js/lal-admin.js:9685
+#: public/js/lal-admin.js:10046
+msgid "Current behaviour"
+msgstr ""
+
+#: public/js/lal-admin.js:9686
+#: public/js/lal-admin.js:9928
+#: public/js/lal-admin.js:10041
+msgid "Active sessions"
+msgstr ""
+
+#: public/js/lal-admin.js:9688
+#: public/js/lal-admin.js:10227
+msgid "Keep data when the plugin is deleted"
+msgstr ""
+
+#: public/js/lal-admin.js:9689
+#: public/js/lal-admin.js:10232
+msgid "Visitor IP address"
+msgstr ""
+
+#: public/js/lal-admin.js:9754
+#: public/js/lal-admin.js:9782
+msgid "Search settings and screens"
+msgstr ""
+
+#: public/js/lal-admin.js:9760
+#: public/js/lal-admin.js:9771
+#: public/js/lal-admin.js:9941
+msgid "Search"
+msgstr ""
+
+#: public/js/lal-admin.js:9783
+msgid "Search settings and screens…"
+msgstr ""
+
+#: public/js/lal-admin.js:9794
+msgid "No results found."
+msgstr ""
+
+#: public/js/lal-admin.js:9899
+msgid "This is the session you are using right now. You will be logged out. Continue?"
+msgstr ""
+
+#: public/js/lal-admin.js:9907
+#, js-format
+msgid "Log out every session of %s? Your current session is kept."
+msgstr ""
+
+#: public/js/lal-admin.js:9912
+msgid "Log out every user on the site? You stay logged in."
+msgstr ""
+
+#. translators: 1: number of sessions, 2: number of users
+#: public/js/lal-admin.js:9931
+#, js-format
+msgid "%1$d sessions from %2$d users."
+msgstr ""
+
+#: public/js/lal-admin.js:9935
+msgid "Log out all users"
+msgstr ""
+
+#: public/js/lal-admin.js:9939
+msgid "Search by user ID, username or email"
+msgstr ""
+
+#: public/js/lal-admin.js:9940
+msgid "User ID, username or email"
+msgstr ""
+
+#: public/js/lal-admin.js:9944
+msgid "Filter by role"
+msgstr ""
+
+#: public/js/lal-admin.js:9949
+msgid "All roles"
+msgstr ""
+
+#: public/js/lal-admin.js:9954
+msgid "Sort by"
+msgstr ""
+
+#: public/js/lal-admin.js:9956
+msgid "Most recently active"
+msgstr ""
+
+#: public/js/lal-admin.js:9957
+msgid "Most recent login"
+msgstr ""
+
+#: public/js/lal-admin.js:9963
+msgid "User"
+msgstr ""
+
+#: public/js/lal-admin.js:9964
+msgid "Device"
+msgstr ""
+
+#: public/js/lal-admin.js:9965
+msgid "IP address"
+msgstr ""
+
+#: public/js/lal-admin.js:9966
+msgid "Logged in"
+msgstr ""
+
+#: public/js/lal-admin.js:9967
+msgid "Last active"
+msgstr ""
+
+#: public/js/lal-admin.js:9968
+msgid "Actions"
+msgstr ""
+
+#: public/js/lal-admin.js:9971
+msgid "No active sessions found."
+msgstr ""
+
+#: public/js/lal-admin.js:9979
+msgid "you, this session"
+msgstr ""
+
+#. translators: %s: time span such as 5m or 2h
+#: public/js/lal-admin.js:9996
+#, js-format
+msgid "%s ago"
+msgstr ""
+
+#: public/js/lal-admin.js:10000
+msgid "Log out"
+msgstr ""
+
+#: public/js/lal-admin.js:10002
+msgid "All of this user"
+msgstr ""
+
+#: public/js/lal-admin.js:10007
+msgid "Pagination"
+msgstr ""
+
+#: public/js/lal-admin.js:10010
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page, 2: total pages
+#: public/js/lal-admin.js:10014
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: public/js/lal-admin.js:10019
+msgid "Next"
+msgstr ""
+
+#: public/js/lal-admin.js:10035
+msgid "Block the new login"
+msgstr ""
+
+#: public/js/lal-admin.js:10036
+msgid "Allow it and log out the oldest session"
+msgstr ""
+
+#: public/js/lal-admin.js:10037
+msgid "Allow it and log out all other sessions"
+msgstr ""
+
+#: public/js/lal-admin.js:10042
+msgid "Users logged in"
+msgstr ""
+
+#: public/js/lal-admin.js:10046
+msgid "Change settings"
+msgstr ""
+
+#. translators: %d: maximum active logins
+#: public/js/lal-admin.js:10049
+#, js-format
+msgid "Each account may be logged in on %d device(s) at the same time."
+msgstr ""
+
+#: public/js/lal-admin.js:10053
+msgid "When the limit is reached:"
+msgstr ""
+
+#. translators: %d: minutes
+#: public/js/lal-admin.js:10059
+#, js-format
+msgid "Sessions idle for more than %d minutes give their place to a new login."
+msgstr ""
+
+#: public/js/lal-admin.js:10062
+msgid "Administrators are not limited."
+msgstr ""
+
+#: public/js/lal-admin.js:10062
+msgid "Administrators are limited too."
+msgstr ""
+
+#: public/js/lal-admin.js:10122
+msgid "General"
+msgstr ""
+
+#: public/js/lal-admin.js:10137
+msgid "Visitor IP"
+msgstr ""
+
+#: public/js/lal-admin.js:10161
+msgid "Block"
+msgstr ""
+
+#: public/js/lal-admin.js:10161
+msgid "Reject the new login and tell the user to log out elsewhere first."
+msgstr ""
+
+#: public/js/lal-admin.js:10162
+msgid "Allow"
+msgstr ""
+
+#: public/js/lal-admin.js:10162
+msgid "Accept the new login and log out the oldest session(s)."
+msgstr ""
+
+#: public/js/lal-admin.js:10163
+msgid "Logout all"
+msgstr ""
+
+#: public/js/lal-admin.js:10163
+msgid "Accept the new login and log out every other session."
+msgstr ""
+
+#: public/js/lal-admin.js:10167
+msgid "Settings sections"
+msgstr ""
+
+#: public/js/lal-admin.js:10175
+msgid "Login limit"
+msgstr ""
+
+#: public/js/lal-admin.js:10180
+msgid "How many devices can be logged in to the same account at the same time (1–2500). Can be changed per user on their profile screen."
+msgstr ""
+
+#: public/js/lal-admin.js:10187
+#: public/js/lal-admin.js:10189
+msgid "When the limit is reached"
+msgstr ""
+
+#: public/js/lal-admin.js:10207
+msgid "Idle sessions give way after"
+msgstr ""
+
+#: public/js/lal-admin.js:10208
+msgid "A session unused for this many minutes is ended when a new login needs its place, so a forgotten browser cannot lock anyone out."
+msgstr ""
+
+#: public/js/lal-admin.js:10211
+msgid "minutes"
+msgstr ""
+
+#: public/js/lal-admin.js:10218
+msgid "Exempt administrators"
+msgstr ""
+
+#: public/js/lal-admin.js:10219
+msgid "Users who can manage options are never limited. Recommended, so you cannot lock yourself out."
+msgstr ""
+
+#: public/js/lal-admin.js:10224
+msgid "Uninstall"
+msgstr ""
+
+#: public/js/lal-admin.js:10232
+msgid "Forwarding headers can be forged by anyone. Only trust them when your site really is behind that proxy."
+msgstr ""
+
+#: public/js/lal-admin.js:10233
+msgid "This request came through a proxy (a forwarding header is present), but the plugin is set to use the direct connection address. If your site is behind Cloudflare or a load balancer, choose the matching option below."
+msgstr ""
+
+#: public/js/lal-admin.js:10237
+msgid "How to detect the IP"
+msgstr ""
+
+#. translators: %s: IP address
+#: public/js/lal-admin.js:10240
+#, js-format
+msgid "Your IP as detected with the saved setting: %s"
+msgstr ""
+
+#: public/js/lal-admin.js:10244
+msgid "Direct connection (REMOTE_ADDR)"
+msgstr ""
+
+#: public/js/lal-admin.js:10245
+msgid "Behind Cloudflare"
+msgstr ""
+
+#: public/js/lal-admin.js:10246
+msgid "Behind my own proxy / load balancer"
+msgstr ""
+
+#: public/js/lal-admin.js:10253
+msgid "Trusted proxy addresses"
+msgstr ""
+
+#: public/js/lal-admin.js:10254
+msgid "One IP or CIDR range per line. X-Forwarded-For is only read when the request comes from one of these."
+msgstr ""
+
+#: public/js/lal-admin.js:10291
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: public/js/lal-admin.js:10308
+msgid "Limit Active Logins sections"
+msgstr ""
+
+#: public/js/lal-admin.js:10330
+msgid "Help Guides"
+msgstr ""
+
+#: public/js/lal-admin.js:10338
+msgid "Support"
+msgstr ""
+
+#: public/js/lal-admin.js:10348
+msgid "Breadcrumb"
+msgstr ""
+
+#: public/js/lal-admin.js:10370
+msgid "Loading…"
+msgstr ""
